@@ -76,3 +76,10 @@ test('user files can be trashed but protected data cannot', () => {
   assert.throws(() => assertUserFile(path.join(HOME, 'Library')), /protected/);
   assert.throws(() => assertUserFile(path.join(HOME, '.ssh')), /protected/);
 });
+
+test('every directory target root passes the clean-root validator', () => {
+  const { TARGETS } = require('../src/main/targets');
+  for (const target of TARGETS) {
+    for (const root of target.roots || []) assert.doesNotThrow(() => assertSafeCleanRoot(root), root);
+  }
+});

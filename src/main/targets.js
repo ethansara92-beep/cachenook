@@ -149,6 +149,17 @@ const TARGETS = [
     roots: [join('Library', 'Developer', 'CoreSimulator', 'Caches')],
   },
   {
+    id: 'simulator-devices',
+    protected: true,
+    group: 'developer',
+    name: 'Simulator devices',
+    icon: 'device-mobile',
+    description: 'All simulators and their app data. Quit Simulator first; Xcode recreates devices.',
+    risk: 'caution',
+    defaultSelected: false,
+    roots: [join('Library', 'Developer', 'CoreSimulator', 'Devices')],
+  },
+  {
     id: 'npm-cache',
     group: 'developer',
     name: 'npm cache',
@@ -230,6 +241,16 @@ const TARGETS = [
     roots: [join('.cache', 'uv')],
   },
   {
+    id: 'precommit-cache',
+    group: 'developer',
+    name: 'pre-commit and prek hooks',
+    icon: 'package',
+    description: 'Cloned hook repos and environments. Rebuilt on the next commit.',
+    risk: 'safe',
+    defaultSelected: false,
+    roots: [join('.cache', 'pre-commit'), join('.cache', 'prek')],
+  },
+  {
     id: 'conda-pkgs',
     group: 'developer',
     name: 'Conda packages',
@@ -302,7 +323,7 @@ const TARGETS = [
     description: 'Packages cached by pub. Flutter refetches them.',
     risk: 'caution',
     defaultSelected: false,
-    roots: [join('.pub-cache')],
+    roots: [join('.pub-cache', 'hosted'), join('.pub-cache', 'git')],
   },
   {
     id: 'nuget-packages',

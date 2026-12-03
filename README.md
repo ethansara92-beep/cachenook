@@ -33,10 +33,10 @@ Nothing is selected by default. Review, select, delete.
 | Area | Examples |
 | --- | --- |
 | System | App caches, logs, saved state, Trash, Mail downloads, iOS backups |
-| Xcode | DerivedData, device support, archives, SwiftUI previews, simulator caches |
+| Xcode | DerivedData, device support, archives, SwiftUI previews, simulator caches and devices |
 | JavaScript | npm, pnpm, Yarn Berry, Bun, npx, Electron downloads |
 | JVM and Android | Gradle, Maven |
-| Python | uv, conda, `__pycache__` |
+| Python | uv, conda, pre-commit and prek hooks, `__pycache__` |
 | Rust and Go | Cargo registry, Go module cache |
 | AI | Hugging Face, Torch, Whisper, Ollama, LM Studio |
 | Other | CocoaPods repos, Dart/Flutter pub cache, NuGet, Terraform providers |
@@ -190,8 +190,8 @@ The AI API key is stored separately in an encrypted `ai-key` file. It never appe
 
 ```json
 {
-  "version": "1.2.1",
-  "url": "https://example.com/CacheNook-1.2.1.dmg",
+  "version": "1.3.0",
+  "url": "https://example.com/CacheNook-1.3.0.dmg",
   "notes": "What changed"
 }
 ```

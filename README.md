@@ -190,8 +190,8 @@ The AI API key is stored separately in an encrypted `ai-key` file. It never appe
 
 ```json
 {
-  "version": "1.2.1",
-  "url": "https://example.com/CacheNook-1.2.1.dmg",
+  "version": "1.3.0",
+  "url": "https://example.com/CacheNook-1.3.0.dmg",
   "notes": "What changed"
 }
 ```

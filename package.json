@@ -18,7 +18,7 @@
     "dmg": "bash scripts/build-dmg.sh"
   },
   "devDependencies": {
-    "@electron/packager": "^20.3.0",
+    "@electron/packager": "^20.3.1",
     "@tabler/icons": "^3.34.0",
     "electron": "^45.0.0"
   },
